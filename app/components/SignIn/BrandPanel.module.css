@@ -1,0 +1,79 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--green-deep);
+  color: #fff;
+  padding: 40px 40px 48px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.logoIcon {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background: var(--yellow);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.heading {
+  font-size: clamp(26px, 2.6vw, 34px);
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+}
+
+.quote {
+  max-width: 360px;
+  margin-bottom: 40px;
+}
+
+.quote p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.82);
+  margin-bottom: 6px;
+}
+
+.quote cite {
+  font-style: normal;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.stats {
+  display: flex;
+  gap: 32px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.stats span {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+@media (max-width: 860px) {
+  .panel {
+    padding: 24px;
+  }
+
+  .bottom {
+    display: none;
+  }
+}

@@ -46,7 +46,7 @@ export default function Navbar() {
               </span>
             ))}
           </div>
-          <Link href="#" className="btn btn-outline btn-sm">
+          <Link href="/signin" className="btn btn-outline btn-sm">
             {t.signIn}
           </Link>
           <Link href="#" className="btn btn-primary btn-sm">

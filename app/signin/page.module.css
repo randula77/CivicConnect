@@ -1,0 +1,19 @@
+.page {
+  display: grid;
+  grid-template-columns: 43% 1fr;
+  min-height: 100vh;
+}
+
+.formSide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  background: #fff;
+}
+
+@media (max-width: 860px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+}
