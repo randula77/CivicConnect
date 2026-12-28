@@ -1,7 +1,12 @@
 import Link from "next/link";
 import styles from "./BrandPanel.module.css";
 
-export default function BrandPanel() {
+type BrandPanelProps = {
+  /** Show only the short quote, without its author or the stats. */
+  compact?: boolean;
+};
+
+export default function BrandPanel({ compact = false }: BrandPanelProps) {
   return (
     <aside className={styles.panel}>
       <Link href="/" className={styles.logo}>
@@ -18,22 +23,24 @@ export default function BrandPanel() {
 
         <blockquote className={styles.quote}>
           <p>
-            “I reported the broken streetlight near my children&apos;s school. It
-            was fixed in 4 days.”
+            “I reported the broken streetlight near my children&apos;s school.
+            {!compact && " It was fixed in 4 days."}”
           </p>
-          <cite>— Dilani, Matara</cite>
+          {!compact && <cite>— Dilani, Matara</cite>}
         </blockquote>
 
-        <div className={styles.stats}>
-          <div>
-            <strong>8,915</strong>
-            <span>issues fixed</span>
+        {!compact && (
+          <div className={styles.stats}>
+            <div>
+              <strong>8,915</strong>
+              <span>issues fixed</span>
+            </div>
+            <div>
+              <strong>142</strong>
+              <span>local authorities</span>
+            </div>
           </div>
-          <div>
-            <strong>142</strong>
-            <span>local authorities</span>
-          </div>
-        </div>
+        )}
       </div>
     </aside>
   );
